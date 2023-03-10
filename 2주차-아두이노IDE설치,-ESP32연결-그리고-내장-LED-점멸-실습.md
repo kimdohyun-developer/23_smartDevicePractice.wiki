@@ -28,12 +28,6 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 ![image](https://user-images.githubusercontent.com/103937366/224278779-ceb48fac-0d06-413a-8937-70bb5f43d4f3.png)
 
-만약 여기까지 한 상태에서 코드를 업로드 시켰는 데
-
-![image](https://user-images.githubusercontent.com/103937366/224279290-ce167bdf-9579-43b7-9e1a-91b0e8c7d2f4.png)
-
-위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
-
 # **3. 내장 LED 점멸 실습**
 
 ### **코드**
@@ -68,6 +62,13 @@ https://user-images.githubusercontent.com/103937366/224285552-1a1192bd-f325-400f
 
 
 ### **에러 발생과 해결과정(중요★★★★★)**
+
+만약 코드를 업로드 시켰는 데
+
+![image](https://user-images.githubusercontent.com/103937366/224279290-ce167bdf-9579-43b7-9e1a-91b0e8c7d2f4.png)
+
+위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
+
 우선 장치 관리자에 들어가 본다. 장치 관리자에 들어가서 포트 부분을 한번 확인해 볼것이다.
 
 ![image](https://user-images.githubusercontent.com/103937366/224279543-e86ac9ba-67a2-4529-b46f-e58a47013f41.png)
