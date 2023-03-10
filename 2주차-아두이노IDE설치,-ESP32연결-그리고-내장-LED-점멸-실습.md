@@ -85,6 +85,8 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 https://user-images.githubusercontent.com/103937366/224285552-1a1192bd-f325-400f-9f29-37d0b9d172c3.mp4
 
++여기에서 코드가 업로드 되지 않고 에러가 발생한다면 위의 ESP32 연결 부분의 "추가 단계"를 보고 오길 바란다.
+
 
 
 
