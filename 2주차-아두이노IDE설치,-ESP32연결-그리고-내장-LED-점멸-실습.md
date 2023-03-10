@@ -21,12 +21,15 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 ![image](https://user-images.githubusercontent.com/103937366/224277919-aa73eccd-81ad-474b-b5af-5bb74ad20f57.png)
 
 알수없음 COM1을 누르고 
+
 ![image](https://user-images.githubusercontent.com/103937366/224278405-373264e7-7a90-44b4-8f90-ff059ec0d275.png)
 
 위와 같은 창에서 ESP32 Dev Module을 선택해준다.
+
 ![image](https://user-images.githubusercontent.com/103937366/224278779-ceb48fac-0d06-413a-8937-70bb5f43d4f3.png)
 
 만약 여기까지 한 상태에서 코드를 업로드 시켰는 데
+
 ![image](https://user-images.githubusercontent.com/103937366/224279290-ce167bdf-9579-43b7-9e1a-91b0e8c7d2f4.png)
 
 위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
