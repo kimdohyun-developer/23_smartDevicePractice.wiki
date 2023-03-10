@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 설치를 완벽하게 끝냈다면 아두이노IDE에 들어가 포트를 다시 설정하고 실행해본다면 정상적으로 작동할 것이다.
 
 # **3. 내장 LED 점멸 실습**
-우선 처음이니 아두이노IDE에 있는 예제중 하나인 blink를 실행해보겠다.
+오늘의 실습은 내장 LED 점멸이다.
 
 `int LED_BUILTIN = 2; //내장 LED의 번호는 2 이다.`
 
