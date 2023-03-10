@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 잘 연결되었다면 이렇게 나타날 것이고 잘 나타나지 않는다면 맨 위에 경고 아이콘과 같이 나타날 것이다.
 
-문제의 원인은 sp1202의 드라이버가 설치되지 않았기 때문이다. 
+문제의 원인은 CP1202의 드라이버가 설치되지 않았기 때문이다. 
 
 문제를 해결하기 위해 https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads 에 들어가서 
 
