@@ -35,6 +35,9 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
 
 # **3. 내장 LED 점멸 실습**
+
+### **코드**
+
 오늘의 실습은 내장 LED 점멸이다.
 
 `int LED_BUILTIN = 2; //내장 LED의 번호는 2 이다.`
