@@ -42,10 +42,15 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 잘 연결되었다면 이렇게 나타날 것이고 잘 나타나지 않는다면 맨 위에 경고 아이콘과 같이 나타날 것이다.
 
 문제의 원인은 sp1202의 드라이버가 설치되지 않았기 때문이다. 
+
 문제를 해결하기 위해 https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads 에 들어가서 
+
 ![image](https://user-images.githubusercontent.com/103937366/224280533-056adb34-550b-4dad-b069-eece280b3e8b.png)
+
 위처럼 다운로드에 들어가 파일을 다운로드 받고 압축풀기를 해준다.
+
 이제 다시 장치 관리자에 가서 경고 아이콘이 있는 cp1202 USB UART Bridge를 우클릭 해주고 드라이브 업데이트를 눌러준다. 
+
 그럼 아래와 같은 창이 뜨는 데 여기서 내 컴퓨터에서 드라이버 찾아보기를 눌러주고
 
 ![image](https://user-images.githubusercontent.com/103937366/224282158-58f9d1b3-86fa-4ffc-92b9-124b98b2994b.png)
