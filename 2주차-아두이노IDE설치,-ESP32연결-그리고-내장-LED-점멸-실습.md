@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
 
-### **추가 단계**
+### **추가 단계(중요★★★★★)**
 우선 장치 관리자에 들어가 본다. 장치 관리자에 들어가서 포트 부분을 한번 확인해 볼것이다.
 
 ![image](https://user-images.githubusercontent.com/103937366/224279543-e86ac9ba-67a2-4529-b46f-e58a47013f41.png)
