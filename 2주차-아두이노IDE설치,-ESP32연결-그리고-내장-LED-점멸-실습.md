@@ -69,7 +69,7 @@ https://user-images.githubusercontent.com/103937366/224285552-1a1192bd-f325-400f
 
 위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
 
-우선 장치 관리자에 들어가 본다. 장치 관리자에 들어가서 포트 부분을 한번 확인해 볼것이다.
+우선 장치 관리자에 들어가서 포트 부분을 확인해본다.
 
 ![image](https://user-images.githubusercontent.com/103937366/224279543-e86ac9ba-67a2-4529-b46f-e58a47013f41.png)
 
