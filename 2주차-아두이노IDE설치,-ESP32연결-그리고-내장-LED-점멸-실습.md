@@ -34,33 +34,6 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 위와 같은 화면이 나타난다면 아래의 단계를 추가적으로 진행한다.
 
-### **추가 단계(중요★★★★★)**
-우선 장치 관리자에 들어가 본다. 장치 관리자에 들어가서 포트 부분을 한번 확인해 볼것이다.
-
-![image](https://user-images.githubusercontent.com/103937366/224279543-e86ac9ba-67a2-4529-b46f-e58a47013f41.png)
-
-잘 연결되었다면 이렇게 나타날 것이고 잘 나타나지 않는다면 맨 위에 경고 아이콘과 같이 나타날 것이다.
-
-문제의 원인은 CP1202의 드라이버가 설치되지 않았기 때문이다. 
-
-문제를 해결하기 위해 https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads 에 들어가서 
-
-![image](https://user-images.githubusercontent.com/103937366/224280533-056adb34-550b-4dad-b069-eece280b3e8b.png)
-
-위처럼 다운로드에 들어가 파일을 다운로드 받고 압축풀기를 해준다.
-
-이제 다시 장치 관리자에 가서 경고 아이콘이 있는 cp1202 USB UART Bridge를 우클릭 해주고 드라이브 업데이트를 눌러준다. 
-
-그럼 아래와 같은 창이 뜨는 데 여기서 내 컴퓨터에서 드라이버 찾아보기를 눌러주고
-
-![image](https://user-images.githubusercontent.com/103937366/224282158-58f9d1b3-86fa-4ffc-92b9-124b98b2994b.png)
-
- 아까 압축을 풀어둔 드라이버의 경로를 넣어주면 된다.
-
-![image](https://user-images.githubusercontent.com/103937366/224282346-6177c5a6-312a-4979-910b-a9623a2dcd4e.png)
-
-설치를 완벽하게 끝냈다면 아두이노IDE에 들어가 포트를 다시 설정하고 실행해본다면 정상적으로 작동할 것이다.
-
 # **3. 내장 LED 점멸 실습**
 오늘의 실습은 내장 LED 점멸이다.
 
@@ -90,7 +63,34 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 https://user-images.githubusercontent.com/103937366/224285552-1a1192bd-f325-400f-9f29-37d0b9d172c3.mp4
 
-+여기에서 코드가 업로드 되지 않고 에러가 발생한다면 위의 ESP32 연결 부분의 "추가 단계"를 보고 오길 바란다.
+
+### **에러 발생과 해결과정(중요★★★★★)**
+우선 장치 관리자에 들어가 본다. 장치 관리자에 들어가서 포트 부분을 한번 확인해 볼것이다.
+
+![image](https://user-images.githubusercontent.com/103937366/224279543-e86ac9ba-67a2-4529-b46f-e58a47013f41.png)
+
+잘 연결되었다면 이렇게 나타날 것이고 잘 나타나지 않는다면 맨 위에 경고 아이콘과 같이 나타날 것이다.
+
+문제의 원인은 CP1202의 드라이버가 설치되지 않았기 때문이다. 
+
+문제를 해결하기 위해 https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads 에 들어가서 
+
+![image](https://user-images.githubusercontent.com/103937366/224280533-056adb34-550b-4dad-b069-eece280b3e8b.png)
+
+위처럼 다운로드에 들어가 파일을 다운로드 받고 압축풀기를 해준다.
+
+이제 다시 장치 관리자에 가서 경고 아이콘이 있는 cp1202 USB UART Bridge를 우클릭 해주고 드라이브 업데이트를 눌러준다. 
+
+그럼 아래와 같은 창이 뜨는 데 여기서 내 컴퓨터에서 드라이버 찾아보기를 눌러주고
+
+![image](https://user-images.githubusercontent.com/103937366/224282158-58f9d1b3-86fa-4ffc-92b9-124b98b2994b.png)
+
+ 아까 압축을 풀어둔 드라이버의 경로를 넣어주면 된다.
+
+![image](https://user-images.githubusercontent.com/103937366/224282346-6177c5a6-312a-4979-910b-a9623a2dcd4e.png)
+
+설치를 완벽하게 끝냈다면 아두이노IDE에 들어가 포트를 다시 설정하고 실행해본다면 정상적으로 작동할 것이다.
+
 
 
 
