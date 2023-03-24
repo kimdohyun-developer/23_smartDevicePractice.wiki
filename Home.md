@@ -1,2 +1,3 @@
 Welcome to the 23_smartDevicePractice wiki!
 * [2주차 실습](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8IDE%EC%84%A4%EC%B9%98,-ESP32%EC%97%B0%EA%B2%B0-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%82%B4%EC%9E%A5-LED-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5)
+*[3주차 실습](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/3%EC%A3%BC%EC%B0%A8-%EC%99%B8%EB%B6%80-LED-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5)
