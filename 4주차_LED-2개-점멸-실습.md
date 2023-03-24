@@ -16,6 +16,7 @@ GPIO0의 input이 low면 esp32는 컴퓨터와 연결된 상태이고 프로그�
 ESP32의 부트로더(BootLoader)는 2개가 있다고 한다.
 
 첫번째 부트로더(BootLoader)는 1st stage bootloader(ROM BootLoader)이며 칩안에 있다고 한다.
+
 ![image](https://user-images.githubusercontent.com/103937366/227497551-4859d817-277a-4045-8fd5-6c5dcf2ae85d.png)
 
 초기화(reset)와 관련된 작업을 진행하고 보안관련 부팅(EX: Secure boot)에 대한 판단을 한다. 마지막으로 두번째 부트로더(BootLoader)로 로딩을한다.
