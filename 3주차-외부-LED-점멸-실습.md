@@ -1,5 +1,6 @@
 # **ESP32의 핀맵**
-![회로도](![image](https://user-images.githubusercontent.com/103937366/227430557-74530118-5f48-45ac-b01a-b5650214767e.png))
+![image](https://user-images.githubusercontent.com/103937366/227430617-7eb62933-9430-40b3-a311-642856db5c93.png)
+
 이 핀맵을 보며 브레드 보드 위에 배선을 해야 쉽다. 그리고 GND는 -극이라는 점을 기억해두자.
 
 # 회로구성
