@@ -1,8 +1,8 @@
 # **프로세서의 종류와 특징**
-* MPU: Micro Processor Unit으로 CPU의 기능만 수행하는 칩입니다. MPU는 메모리나 입출력 장치와 같은 주변 장치를 별도로 연결해야 합니다.
-* MCU: Micro Controller Unit으로 CPU의 기능을 하는 핵심 장치와 그 주변 장치들을 포함하고 있는 통합형 칩셋입니다. 
-* SoC: System on Chip으로 하나의 칩에 여러 가지 기능이 통합된 형태입니다. SoC에는 CPU, GPU, 메모리 등이 한 칩에 모두 들어 있습니다.
-* AP: Application Processor로 스마트폰의 두뇌라고 불립니다. AP는 다양한 기능이 하나의 칩으로 통합된 형태로 SoC의 일종입니다.
+* MPU: Micro Processor Unit으로 CPU의 기능만 수행하는 칩입니다. MPU는 메모리나 입출력 장치와 같은 주변 장치를 별도로 연결해야 한다.
+* MCU: Micro Controller Unit으로 CPU의 기능을 하는 핵심 장치와 그 주변 장치들을 포함하고 있는 통합형 칩셋이다
+* SoC: System on Chip으로 하나의 칩에 여러 가지 기능이 통합된 형태입니다. SoC에는 CPU, GPU, 메모리 등이 한 칩에 모두 들어 있다.
+* AP: Application Processor로 스마트폰의 두뇌라고 불립니다. AP는 다양한 기능이 하나의 칩으로 통합된 형태로 SoC의 일종이다.
 
 
 # **ESP32의 핀맵**
