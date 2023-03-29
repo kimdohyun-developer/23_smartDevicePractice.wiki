@@ -1,11 +1,11 @@
-# **1. 아두이노IDE 설치**
+# **아두이노IDE 설치**
 
 아두이노IDE는 다음의 사이트에서 설치할 수 있다.
 
 https://www.arduino.cc/en/software
 ![image](https://user-images.githubusercontent.com/103937366/224275689-4460c223-24cb-41ad-b438-ecc6403670ec.png)
 
-# **2.ESP32 연결**
+# **ESP32 연결**
 ### **1단계**
 ESP32를 연결하려면 우선 추가 보드 관리자에 ESP32를 추가해야한다.
 ![image](https://user-images.githubusercontent.com/103937366/224276533-9b93f411-b78e-4cb0-b70d-e001ae0903a0.png)
@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 ![image](https://user-images.githubusercontent.com/103937366/224278779-ceb48fac-0d06-413a-8937-70bb5f43d4f3.png)
 
-# **3. 내장 LED 점멸 실습**
+# **내장 LED 점멸 실습**
 
 ### **코드**
 
