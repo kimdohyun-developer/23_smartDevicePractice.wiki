@@ -11,10 +11,9 @@
 이 핀맵을 보며 브레드 보드 위에 배선을 해야 쉽다. 그리고 GND는 -극이라는 점을 기억해두자.
 
 # 회로구성
-## 위에서 봤을 때
-![image](https://user-images.githubusercontent.com/103937366/225840890-e0b177f4-651b-484e-a45f-f018240fe087.png)
-## 측면에서 봤을 때
-![image](https://user-images.githubusercontent.com/103937366/225840833-14469cee-08c7-4c00-beca-92451eb863df.png)
+## 회로도
+![image](https://user-images.githubusercontent.com/103937366/228609228-33197dcb-4762-4c69-bd86-4b01a9347656.png)
+
 ## 회로 설명
 발광 다이오드의 +극을 23번 핀에 연결하고 -극을 GND에 연결한다. 이때 GND에 연결한 선을 저항에 연결한다. 마지막으로 발광 다이오드의 -극을 저항과 연결한다.
 ## 저항을 사용하는 이유
