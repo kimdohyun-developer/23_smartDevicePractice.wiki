@@ -188,7 +188,7 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 https://user-images.githubusercontent.com/103937366/229108781-779f90be-3a10-4cd7-a4aa-2bbe26392db2.mp4
 
 ## LCD연결 오류 해결 과정
-다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야 한다.
+다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다.
 
 ![image](https://user-images.githubusercontent.com/103937366/229110287-e0a546b4-31f6-4af6-8ba7-e4a54fc4366f.png)
 
@@ -202,10 +202,3 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 
 
 
-# 오류 해결 과정
-
-
-## LCD 핀 문제 해결
-
-
-다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야 한다.
