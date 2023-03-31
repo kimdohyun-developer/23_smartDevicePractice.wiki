@@ -47,138 +47,16 @@ LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 
 
 
 
-# 코드
+# 실습-DHT11
+## 회로구성
+![image](https://user-images.githubusercontent.com/103937366/229083388-850c035a-aac0-4ff0-9ce8-579fb1b6ecb4.png)
 
-`#include <DHT.h>`
+# 실습-LCD
+## 회로구성
 
-`#define DHTPIN 13`
 
-`#define DHTTYPE DHT11`
+# 실습- Both
 
-`DHT dht(DHTPIN, DHTTYPE);`
-
-
-
-`#include<Wire.h>`
-
-`#include<LiquidCrystal_I2C.h>`
-
-`LiquidCrystal_I2C lcd(0x27,16,2);`
-
-
-
-
-`int a=0;`
-
-`int b=0;`
-
-`unsigned long timeVal=0; //이전 시간`
-
-`void setup() {`
-
-  `Serial.begin(9600);//시리얼 프린트 시작`
-
-   `dht.begin();`
-
-
-   `//lcd 구현부`
-
-  `lcd.init(); //초기화`
-
-  `lcd.backlight();`
-
-`}`
-
-`void loop() {`
-
- `float  t = dht.readTemperature(); //온도값을 대입`
-
- `float  h = dht.readHumidity();   //습도값을 대입`
-
-  `Serial.print("Temperture: ");`
-
-  `Serial.println(t);`
-
-  `Serial.print(" C ");`
-
-  `Serial.print("Humidity: ");`
-
-  `Serial.print(h);`
-
-  `Serial.println(" %");`
-
-
-`//delay없이 초세기-> a를 기준으로 b도 움직일 수 있음.`
-
- `if(millis()-timeVal>=1000){`
-
-   a++; 
-
-   `timeVal=millis();`
-
-   `if(a%2==0){`
-
-    b++;
-
-   `}`
-
-  `}`
-
-
-  `if(a==16){`
-
-    a=0;
-
-  `}`
-
-  `if(b==16){`
-
-    b=0;
-
-  `}`
-
-  `lcdPrint(a,b,t,h); //매개변수로 각자 움직일 초, 온도, 습도를 받음.`
-
-`}`
-
-`//메소드로 한번에 관리.`
-
-`void lcdPrint(int a, int b, float t, float h){`
-
-
-  `//온도`
-
-  `lcd.setCursor(a,0);`
-
-  `lcd.print(" ");`
-
-  `lcd.setCursor(1+a,0);`
-
-  `lcd.print("Temp: ");`
-
-  `lcd.setCursor(6+a,0);`
-
-  `lcd.print(t);`
-
-  `//습도`
-
-  `lcd.setCursor(b,1);`
-
-  `lcd.print(" ");`
-
-  `lcd.setCursor(1+b,1);`
-
-  `lcd.print("Hum: ");`
-
-  `lcd.setCursor(5+b,1);`
-
-  `lcd.print(h);`
-
-  `lcd.setCursor(10+b,1);`
-
-  `lcd.print("%");`
-  
-`}`
 
 # 오류 해결 과정
 
