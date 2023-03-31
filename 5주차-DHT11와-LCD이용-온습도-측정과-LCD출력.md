@@ -61,9 +61,17 @@ DHT11은 두 전극 사이의 전기 저항을 측정하여 수증기를 감지�
 LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 뒤 그 사이에 액정을 배치함으로써 액정의 움직임에 따라 빛의 각도를 틀어줘 빠져나가는 빛의 양을 조절하는 원리를 이용한다.
 
 ## I2C 통신이란? 
-![image](https://user-images.githubusercontent.com/103937366/229047408-044a2ad1-e284-4c1c-b1a5-a9b92025da2d.png)
+![image](https://user-images.githubusercontent.com/103937366/229119602-170ea3f9-5ce9-4cbe-b67d-f68e9f0c252b.png)
 
+Inter-Integrated Circut(I2C)는 IC 사이 통신 링크를 제공하는 양방향 2와이어 직렬 버스 이다.
 
+즉, 두 가닥(SDA,SCL)으로 직렬 통신을 하는 통신 프로토콜 이다.
+
+![image](https://user-images.githubusercontent.com/103937366/229119044-f41eddd1-1e18-4374-aa0d-90e334e06381.png)
+
+우리는 위의 모듈을 통해 I2C통신을 사용했고 그 덕분에 아래처럼 많은 핀에 연결을 할 필요가 없어졌다.
+
+![image](https://user-images.githubusercontent.com/103937366/229121660-f938ab63-b86b-4d84-82da-8ecf36a82d69.png)
 
 # 실습-DHT11
 ## 회로구성
