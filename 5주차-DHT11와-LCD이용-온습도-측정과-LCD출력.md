@@ -134,7 +134,7 @@
   
 `}`
 
-# 오류해결과정
+# 오류 해결 과정
 
 DHT11을 사용해서 값을 측정할 때 아래처럼 오류가 난다.
 ![int오류](https://user-images.githubusercontent.com/103937366/229038824-0a4921ce-d67c-4c3f-92f9-4a1afabd1851.png)
