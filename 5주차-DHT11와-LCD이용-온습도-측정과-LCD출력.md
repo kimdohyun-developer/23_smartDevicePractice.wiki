@@ -200,5 +200,109 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 
 ![image](https://user-images.githubusercontent.com/103937366/229085653-51b55715-d99f-46da-900c-b4ca4e395743.png)
 
+## 코드
+`#include <DHT.h>`
+
+`#define DHTPIN 13`
+
+`#define DHTTYPE DHT11`
+
+`DHT dht(DHTPIN, DHTTYPE);`
+
+
+`#include<Wire.h>`
+
+`#include<LiquidCrystal_I2C.h>`
+
+`LiquidCrystal_I2C lcd(0x27,16,2);`
+
+`unsigned long timeVal=0; //이전 시간`
+
+
+
+
+`void setup() {`
+
+  `  Serial.begin(9600);//시리얼 프린트 시작`
+
+   `  dht.begin();`
+
+   `  //lcd 구현부`
+
+  `  lcd.init(); //초기화`
+
+  `  lcd.backlight();`
+
+`}`
+
+`void loop() {`
+
+ `  if(millis()-timeVal>=1000){`
+
+   `    float  t = dht.readTemperature(); //온도값을 대입`
+
+   `    float  h = dht.readHumidity();   //습도값을 대입`
+
+   `    Serial.print("Temperture: ");`
+
+   `    Serial.println(t);`
+
+   `    Serial.print("Humidity: ");`
+
+   `    Serial.print(h);`
+
+   `    Serial.println(" %");`
+
+   `    timeVal=millis();`
+
+   
+
+  `     lcdPrint(t,h); //매개변수로 각자 움직일 초, 온도, 습도를 받음.`
+  
+  `  }`
+
+
+  
+`}`
+
+`//메소드로 한번에 관리.`
+
+`void lcdPrint( float t, float h){`
+
+  `  //온도`
+
+   `  lcd.setCursor(0,0);`
+
+  `  lcd.print(" ");`
+
+  `  lcd.setCursor(1,0);`
+
+  `  lcd.print("Temp: ");`
+
+  `  lcd.setCursor(6,0);`
+
+  `  lcd.print(t);`
+
+  `  //습도`
+
+  `  lcd.setCursor(0,1);`
+
+  `  lcd.print(" ");`
+
+  `  lcd.setCursor(1,1);`
+
+  `  lcd.print("Hum: ");`
+
+  `  lcd.setCursor(5,1);`
+
+  `  lcd.print(h);`
+
+  `  lcd.setCursor(10,1);`
+
+  `  lcd.print("%");`
+  
+`}`
+
+
 
 
