@@ -50,27 +50,98 @@ LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 
 # 실습-DHT11
 ## 회로구성
 ![image](https://user-images.githubusercontent.com/103937366/229083388-850c035a-aac0-4ff0-9ce8-579fb1b6ecb4.png)
+## 코드
+
+`#include <DHT.h>`
+
+`#define DHTPIN 13`
+
+`#define DHTTYPE DHT11`
+
+`DHT dht(DHTPIN, DHTTYPE);`
+
+`unsigned long timeVal =0;`
+
+
+`void setup() {`
+
+  `Serial.begin(9600);//시리얼 프린트 시작`
+
+   `dht.begin();`
+
+`}`
+
+`void loop() {`
+  
+  `  if(millis()-timeVal>=1000){`
+
+   `    float  t = dht.readTemperature(); //온도값을 대입`
+
+   `    float  h = dht.readHumidity();   //습도값을 대입`
+
+   `    Serial.print("Temperture: ");`
+
+   `    Serial.print(t);`
+
+   `    Serial.print(" C ");`
+
+   `    Serial.print("Humidity: ");`
+
+   `    Serial.print(h);`
+
+   `    Serial.print(" %");`
+
+   `    Serial.println("");`
+
+   `    timeVal=millis();`
+
+   `  }`
+
+`}`
+
+## 실행
+
+
+https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f-b1f1-cf204da319a1.mp4
+
+
+## DHT11센서 오류 해결과정
+
+아래와 같이 DHT11을 사용해서 값을 측정할 때 temperture와 humidity가 float형일 때는 nan, int형일 때는 2147483647로 오류가 난다면
+![image](https://user-images.githubusercontent.com/103937366/229090169-16bca61f-da11-4b02-8340-f8fddab6ee55.png)
+
+ `dht.begin();`을 setup(){}에 추가한다. 그럼 정상으로 작동된다.
+
+## Serial Plotter로 그래프 그리기
+하나의 값이라면 `Serial.println(t)`로 하나만 그릴 수 있지만 온도와 습도를 둘다 그래프로 그리기 위해서는 
+
+`Serial.print(t);`
+
+`Serial.print(',');`
+
+`Serial.println(h);`
+
+위와 같은 코드를 바꾸어 주어야 한다. 그럼 다음과 같이 SerialPlotter에서 두 개의 변수로 그래프가 그려지는 것을 볼 수 있다. 
+
+![image](https://user-images.githubusercontent.com/103937366/229091189-522d9622-2fd1-406d-aa01-849c27440425.png)
+
+
 
 # 실습-LCD
 ## 회로구성
+![스크린샷 2023-03-31 183730](https://user-images.githubusercontent.com/103937366/229085739-9b142d54-2c4b-4456-91b4-976de912b66f.png)
+
 
 
 # 실습- Both
+## 회로구성
+
+![image](https://user-images.githubusercontent.com/103937366/229085653-51b55715-d99f-46da-900c-b4ca4e395743.png)
+
 
 
 # 오류 해결 과정
 
-## DHT11센서 오류
-
-DHT11을 사용해서 값을 측정할 때 아래처럼 오류가 난다.
-![int오류](https://user-images.githubusercontent.com/103937366/229038824-0a4921ce-d67c-4c3f-92f9-4a1afabd1851.png)
-![float오류](https://user-images.githubusercontent.com/103937366/229038842-08d2800b-8117-424d-9f86-dd077fcc65d1.png)
-
-이것을 해결하는 방법은 `dht.begin();`을 setup(){}에 추가한다.
-
-![실행화면](https://user-images.githubusercontent.com/103937366/229039149-76b29be6-ec5d-4fdf-b73b-5dd8bee51420.png)
-
-그럼 위의 화면처럼 정상작동한다.
 
 ## LCD 핀 문제 해결
 
