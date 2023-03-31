@@ -1,5 +1,5 @@
 
-# DHT11
+# DHT11-온습도센서
 ## DHT11 스펙
 
 ![image](https://user-images.githubusercontent.com/103937366/229114099-8baf1ac2-ca1f-448e-ae5e-b125c4d4df90.png)
