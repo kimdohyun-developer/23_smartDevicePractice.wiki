@@ -73,6 +73,9 @@ Inter-Integrated Circut(I2C)는 IC(집적회로-Integrated Circut) 사이 통신
 
 ![image](https://user-images.githubusercontent.com/103937366/229121660-f938ab63-b86b-4d84-82da-8ecf36a82d69.png)
 
+I2C에 대해 자세히 알고 싶다면 https://mickael-k.tistory.com/184 으로 가보길 권한다. 설명이 쉽게 되어있다.
+사진은 가져왔음을 밝힌다.
+
 # 실습-DHT11
 ## 회로구성
 ![image](https://user-images.githubusercontent.com/103937366/229083388-850c035a-aac0-4ff0-9ce8-579fb1b6ecb4.png)
