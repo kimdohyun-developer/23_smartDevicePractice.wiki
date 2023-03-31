@@ -1,3 +1,6 @@
+
+
+
 # 코드
 
 `#include <DHT.h>`
@@ -131,3 +134,14 @@
   
 `}`
 
+# 오류해결과정
+
+DHT11을 사용해서 값을 측정할 때 아래처럼 오류가 난다.
+![int오류](https://user-images.githubusercontent.com/103937366/229038824-0a4921ce-d67c-4c3f-92f9-4a1afabd1851.png)
+![float오류](https://user-images.githubusercontent.com/103937366/229038842-08d2800b-8117-424d-9f86-dd077fcc65d1.png)
+
+이것을 해결하는 방법은 `dht.begin();`을 setup(){}에 추가한다.
+
+![실행화면](https://user-images.githubusercontent.com/103937366/229039149-76b29be6-ec5d-4fdf-b73b-5dd8bee51420.png)
+
+그럼 위의 화면처럼 정상작동한다.
