@@ -2,45 +2,63 @@
 # DHT11
 ## DHT11 스펙
 
-![제목 없음](https://user-images.githubusercontent.com/103937366/229048522-95159a0f-31d6-4877-b952-35d59740c655.png)
+![image](https://user-images.githubusercontent.com/103937366/229114099-8baf1ac2-ca1f-448e-ae5e-b125c4d4df90.png)
 
-
-> 습도 측정 범위 : 20-90% RH
+> 습도 측정 범위 : 20~90% RH
 
 > 습도 오차 범위 : ±5% RH
 
-> 측정 온도 범위 : 0-50 °C
+> 측정 온도 범위 : 0~50 °C
 
 > 온도 오차 범위 : ±2% °C
 
-> 동작 전압 : 5V
+> 동작 전압 : 3~5V
 
 > 소비 전력 : 저전력
 
 ## DHT11의 원리
 
-DHT11은 두 전극 사이의 전기 저항을 측정하여 수증기를 감지합니다. 
+![image](https://user-images.githubusercontent.com/103937366/229115738-2e9bbf5e-cf31-4048-a825-9dc0fad416ab.png)
 
-습도 감지 구성 요소는 전극이 표면에 적용된 수분 보유 기판입니다. 
+-출처: https://m.blog.naver.com/iotsensor/221161192417
 
-수증기가 기판에 흡수되면 이온이 기판에 의해 방출되어 전극 사이의 전도성이 증가합니다
 
-두 전극 사이의 저항 변화는 상대 습도에 비례합니다. 
 
-상대 습도가 높을수록 전극 사이의 저항이 감소하고 상대적 습도가 낮 으면 전극 사이의 저항이 증가합니다
+DHT11은 두 전극 사이의 전기 저항을 측정하여 수증기를 감지한다
 
-온도는 표면에 설치된  NTC 온도 센서 (써미스터)를 사용하여 온도에 따른 물질의 저항치 변화값으로 온도를 측정 합니다
+습도 감지 구성 요소는 전극이 표면에 적용된 수분 보유 기판이다.
+
+수증기가 기판에 흡수되면 이온이 기판에 의해 방출되어 전극 사이의 전도성이 증가한다
+
+두 전극 사이의 저항 변화는 상대 습도에 비례한다
+
+상대 습도가 높을수록 전극 사이의 저항이 감소하고 상대적 습도가 낮 으면 전극 사이의 저항이 증가한다
+
+![image](https://user-images.githubusercontent.com/103937366/229116952-db81244f-7b2a-44eb-8ab2-422751fce551.png)
+
+온도는 표면에 설치된  NTC 온도 센서 (thermistor)를 사용하여 온도에 따른 물질의 저항치 변화 값으로 온도를 측정 한다.
+
+위의 사진을 참고하면서 보면 이해하기 쉽다.
 
  
-# Liquid Crystal Display I2C
+# Liquid Crystal Display with I2C module
+## Liquid Crystal Display with I2C module 스펙
 
-![image](https://user-images.githubusercontent.com/103937366/229041631-4c8dc2fa-0f50-409e-814e-1a4e54de153b.png)
+![image](https://user-images.githubusercontent.com/103937366/229117524-92de4411-791f-484e-b71b-20eaa25419dc.png)
 
-## LCD의 원리 
+> 작동전압: 5v
 
-![image](https://user-images.githubusercontent.com/103937366/229041867-44dd45d4-c062-4c0b-a390-fde8b3dd140f.png)
+> 전체 크기: 80mm x 37mm X 19mm
 
-LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 뒤 그 사이에 액정을 배치함으로써 액정의 움직임에 따라 빛의 각도를 틀어줘 빠져나가는 빛의 양을 조절하는 원리를 이용합니다.
+> 디스플레이 구성: 16칸, 2줄
+
+> 통신방식: I2C
+
+## LCD의 원리
+
+![image](https://user-images.githubusercontent.com/103937366/229117791-f87acbca-ba98-4ed7-abcd-3a0f24135ba9.png)
+
+LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 뒤 그 사이에 액정을 배치함으로써 액정의 움직임에 따라 빛의 각도를 틀어줘 빠져나가는 빛의 양을 조절하는 원리를 이용한다.
 
 ## I2C 통신이란? 
 ![image](https://user-images.githubusercontent.com/103937366/229047408-044a2ad1-e284-4c1c-b1a5-a9b92025da2d.png)
