@@ -179,6 +179,8 @@ LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 
 
 # 오류 해결 과정
 
+## DHT11센서 오류
+
 DHT11을 사용해서 값을 측정할 때 아래처럼 오류가 난다.
 ![int오류](https://user-images.githubusercontent.com/103937366/229038824-0a4921ce-d67c-4c3f-92f9-4a1afabd1851.png)
 ![float오류](https://user-images.githubusercontent.com/103937366/229038842-08d2800b-8117-424d-9f86-dd077fcc65d1.png)
@@ -188,3 +190,6 @@ DHT11을 사용해서 값을 측정할 때 아래처럼 오류가 난다.
 ![실행화면](https://user-images.githubusercontent.com/103937366/229039149-76b29be6-ec5d-4fdf-b73b-5dd8bee51420.png)
 
 그럼 위의 화면처럼 정상작동한다.
+
+## LCD 핀
+다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야한다.
