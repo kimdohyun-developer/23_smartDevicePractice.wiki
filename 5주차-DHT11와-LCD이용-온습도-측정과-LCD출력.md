@@ -131,6 +131,68 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 ## 회로구성
 ![스크린샷 2023-03-31 183730](https://user-images.githubusercontent.com/103937366/229085739-9b142d54-2c4b-4456-91b4-976de912b66f.png)
 
+## 코드
+`#include<Wire.h>`
+
+`#include<LiquidCrystal_I2C.h>`
+
+`LiquidCrystal_I2C lcd(0x27,16,2);`
+
+`unsigned long timeVal =0;`
+
+`int a =0;`
+
+
+`void setup() {`
+
+  `  Serial.begin(9600);//시리얼 프린트 시작`
+
+   `  //lcd 구현부`
+
+  `  lcd.init(); //초기화`
+
+  `  lcd.backlight();`
+
+
+`}`
+
+`void loop() {`
+  
+  `  if(millis()-timeVal>=1000){`
+
+  `    lcd.setCursor(a,0);`
+
+  `    lcd.print(" ");`
+
+  `    lcd.setCursor(1+a,0);`
+
+  `    lcd.print("Hello World!");`
+ 
+  `    a++;`
+
+  `    if(a==16)`
+
+  `    {`
+
+   `       a=0;`
+    
+  `    }`
+
+   `  timeVal=millis();`
+
+  `  }`
+
+`}`
+
+## 실행
+https://user-images.githubusercontent.com/103937366/229108781-779f90be-3a10-4cd7-a4aa-2bbe26392db2.mp4
+
+## LCD연결 오류 해결 과정
+다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야 한다.
+
+![image](https://user-images.githubusercontent.com/103937366/229110287-e0a546b4-31f6-4af6-8ba7-e4a54fc4366f.png)
+
+I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 
 
 # 실습- Both
@@ -145,6 +207,5 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 
 ## LCD 핀 문제 해결
 
-![i2c핀](https://user-images.githubusercontent.com/103937366/229047210-f4d5e4b0-f5e9-4004-b326-849d0575baa8.png)
 
-다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야한다.
+다른 센서나 LED처럼 핀번호를 지정해주어 작동을 시키는 줄 알았는데 I2C를 위한 핀이 2개 존재한다. 이걸 조심해야 한다.
