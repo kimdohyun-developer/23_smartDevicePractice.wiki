@@ -303,6 +303,12 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
   
 `}`
 
+## 실행
+
+
+https://user-images.githubusercontent.com/103937366/229112999-30f3464b-f7c9-4635-8966-1b7187c45022.mp4
+
+
 
 
 
