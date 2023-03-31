@@ -63,7 +63,7 @@ LCD는 바로 빛이 직각 상태로 만나게 해 빠져나갈 수 없게 한 
 ## I2C 통신이란? 
 ![image](https://user-images.githubusercontent.com/103937366/229119602-170ea3f9-5ce9-4cbe-b67d-f68e9f0c252b.png)
 
-Inter-Integrated Circut(I2C)는 IC 사이 통신 링크를 제공하는 양방향 2와이어 직렬 버스 이다.
+Inter-Integrated Circut(I2C)는 IC(집적회로-Integrated Circut) 사이 통신 링크를 제공하는 양방향 2와이어 직렬 버스 이다.
 
 즉, 두 가닥(SDA,SCL)으로 직렬 통신을 하는 통신 프로토콜 이다.
 
