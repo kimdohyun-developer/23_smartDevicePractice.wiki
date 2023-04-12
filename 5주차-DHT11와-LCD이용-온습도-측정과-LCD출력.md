@@ -20,9 +20,6 @@
 
 ![image](https://user-images.githubusercontent.com/103937366/229115738-2e9bbf5e-cf31-4048-a825-9dc0fad416ab.png)
 
--출처: https://m.blog.naver.com/iotsensor/221161192417
-
-
 
 DHT11은 두 전극 사이의 전기 저항을 측정하여 수증기를 감지한다
 
@@ -32,7 +29,7 @@ DHT11은 두 전극 사이의 전기 저항을 측정하여 수증기를 감지�
 
 두 전극 사이의 저항 변화는 상대 습도에 비례한다
 
-상대 습도가 높을수록 전극 사이의 저항이 감소하고 상대적 습도가 낮 으면 전극 사이의 저항이 증가한다
+상대 습도가 높을수록 전극 사이의 저항이 감소하고 상대적 습도가 낮으면 전극 사이의 저항이 증가한다
 
 ![image](https://user-images.githubusercontent.com/103937366/229116952-db81244f-7b2a-44eb-8ab2-422751fce551.png)
 
@@ -72,9 +69,6 @@ Inter-Integrated Circut(I2C)는 IC(집적회로-Integrated Circut) 사이 통신
 우리는 위의 모듈을 통해 I2C통신을 사용했고 그 덕분에 아래처럼 많은 핀에 연결을 할 필요가 없어졌다.
 
 ![image](https://user-images.githubusercontent.com/103937366/229121660-f938ab63-b86b-4d84-82da-8ecf36a82d69.png)
-
-I2C에 대해 자세히 알고 싶다면 https://mickael-k.tistory.com/184 으로 가보길 권한다. 설명이 쉽게 되어있다.
-사진은 가져왔음을 밝힌다.
 
 # 실습-DHT11
 ## 회로구성
@@ -136,7 +130,9 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 
 ## DHT11센서 오류 해결과정
 
-아래와 같이 DHT11을 사용해서 값을 측정할 때 temperture와 humidity가 float형일 때는 nan, int형일 때는 2147483647로 오류가 난다면
+아래와 같이 DHT11을 사용해서 값을 측정할 때 temperture와 humidity가 float형일 때는 nan, int형일 때는 2147483647로 
+
+오류가 난다면
 ![image](https://user-images.githubusercontent.com/103937366/229090169-16bca61f-da11-4b02-8340-f8fddab6ee55.png)
 
  `dht.begin();`을 setup(){}에 추가한다. 그럼 정상으로 작동된다.
