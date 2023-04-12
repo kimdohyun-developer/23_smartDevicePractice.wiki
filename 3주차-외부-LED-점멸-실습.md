@@ -12,7 +12,8 @@
 
 # 회로구성
 ## 회로도
-![image](https://user-images.githubusercontent.com/103937366/228609228-33197dcb-4762-4c69-bd86-4b01a9347656.png)
+![image](https://user-images.githubusercontent.com/103937366/231509704-f251dbfa-856a-4e37-89f5-340cafe427b0.png)
+
 
 ## 회로 설명
 발광 다이오드의 +극을 23번 핀에 연결하고 -극을 GND에 연결한다. 이때 GND에 연결한 선을 저항에 연결한다. 마지막으로 발광 다이오드의 -극을 저항과 연결한다.
