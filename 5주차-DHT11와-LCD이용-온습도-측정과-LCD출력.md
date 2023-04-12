@@ -158,7 +158,7 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 
 # 실습-LCD
 ## 회로구성
-![스크린샷 2023-03-31 183730](https://user-images.githubusercontent.com/103937366/229085739-9b142d54-2c4b-4456-91b4-976de912b66f.png)
+## ![image](https://user-images.githubusercontent.com/103937366/231517410-ecd09e9d-7301-416e-b4ac-305853cf5244.png)
 
 ## 코드
 `#include<Wire.h>`
@@ -227,7 +227,9 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 # 실습- Both
 ## 회로구성
 
-![image](https://user-images.githubusercontent.com/103937366/229085653-51b55715-d99f-46da-900c-b4ca4e395743.png)
+
+***
+![image](https://user-images.githubusercontent.com/103937366/231518765-949875a9-f5d4-4e67-bbb8-86fe22b3eea6.png)
 
 ## 코드
 `#include <DHT.h>`
