@@ -31,7 +31,7 @@ ESP32의 부트로더(BootLoader)는 2개가 있다고 한다.
 # **회로 구성**
 ## 회로도
 
-![image](https://user-images.githubusercontent.com/103937366/227477137-2a730e52-1ce9-462b-8c91-684f15a6cd78.png)
+![image](https://user-images.githubusercontent.com/103937366/231511934-d3615652-131c-494d-841d-5c2f70fe77da.png)
 
 3주차 실습처럼 발광 다이오드에 저항을 연결하여 부품의 손상을 예방함. 
 GND는 하나만 쓰고 제어를 할 GPIO23,22에 연결함.
