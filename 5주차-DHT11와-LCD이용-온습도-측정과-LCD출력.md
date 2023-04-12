@@ -78,7 +78,7 @@ I2C에 대해 자세히 알고 싶다면 https://mickael-k.tistory.com/184 으�
 
 # 실습-DHT11
 ## 회로구성
-![image](https://user-images.githubusercontent.com/103937366/229083388-850c035a-aac0-4ff0-9ce8-579fb1b6ecb4.png)
+![image](https://user-images.githubusercontent.com/103937366/231514539-563bba4a-de2d-4038-b95f-2f8ebb4c5309.png)
 ## 코드
 
 `#include <DHT.h>`
