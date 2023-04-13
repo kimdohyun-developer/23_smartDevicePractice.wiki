@@ -70,6 +70,94 @@ Inter-Integrated Circut(I2C)는 IC(집적회로-Integrated Circut) 사이 통신
 
 ![image](https://user-images.githubusercontent.com/103937366/229121660-f938ab63-b86b-4d84-82da-8ecf36a82d69.png)
 
+## LCD 주소 찾기
+각 LCD마다 제조사가 다르기 때문에 LCD의 주소가 다를 수 있다. 그러므로 LCD의 주소를 확인해 보아야한다.
+### 코드
+
+#include <Wire.h>
+ 
+void setup(){
+
+    Wire.begin();
+
+    Serial.begin(115200);
+
+    Serial.println("\nI2C Scanner");
+
+}
+ 
+void loop(){
+
+    byte error, address;
+
+    int nDevices;
+
+    Serial.println("Scanning...");
+
+    nDevices = 0;
+
+  for(address = 1; address < 127; address++ ){
+
+    Wire.beginTransmission(address);
+
+    error = Wire.endTransmission();
+
+    if(error == 0) {
+
+      Serial.print("I2C device found at address 0x");
+
+      if(address<16){
+
+        Serial.print("0");
+
+      }
+
+      Serial.println(address,HEX);
+
+      nDevices++;
+
+    }
+
+    else if(error==4) {
+
+      Serial.print("Unknow error at address 0x");
+
+      if(address<16){
+
+        Serial.print("0");
+
+      }
+
+      Serial.println(address,HEX);
+
+    }    
+
+  }
+
+  if(nDevices == 0){
+
+    Serial.println("No I2C devices found\n");
+
+  }
+
+  else{
+
+    Serial.println("done\n");
+
+  }
+
+  delay(5000);    
+      
+}
+
+### 실행결과
+![image](https://user-images.githubusercontent.com/103937366/231701830-59dd7073-a20f-4615-89d5-863850d5794a.png)
+
+위의 사진처럼 주소가 0x27로 나오는 것을 볼 수 있다.
+
+
+
+
 # 실습-DHT11
 ## 회로구성
 ![image](https://user-images.githubusercontent.com/103937366/231514539-563bba4a-de2d-4038-b95f-2f8ebb4c5309.png)
@@ -224,7 +312,7 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 ## 회로구성
 
 
-***
+
 ![image](https://user-images.githubusercontent.com/103937366/231518765-949875a9-f5d4-4e67-bbb8-86fe22b3eea6.png)
 
 ## 코드
@@ -334,6 +422,7 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
 
 
 https://user-images.githubusercontent.com/103937366/229112999-30f3464b-f7c9-4635-8966-1b7187c45022.mp4
+
 
 
 
