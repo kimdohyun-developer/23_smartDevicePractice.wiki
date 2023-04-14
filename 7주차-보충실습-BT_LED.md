@@ -112,15 +112,35 @@
 
 `#endif`
 
-→"CONFIG_BT_ENABLED"와 "CONFIG_BLUEDROID_ENABLED"가 정의되어 있는지 체크하고 정의되어있지 않다면 
+**→** **CONFIG_BT_ENABLED**와 **CONFIG_BLUEDROID_ENABLED**가 정의되어 있는지 체크하고 정의되어있지 않다면 
 " Bluetooth is not enabled! Please run " make menuconfig " to and enable it"이라는 에러메세지를 출력한다.
+("CONFIG_BT_ENABLED"와 "CONFIG_BLUEDROID_ENABLED"는 블루투스를 사용하기 위해 활성화해야 하는 것이다.)
 
-이 경우, make menuconfig를 실행하여 블루투스 기능을 활성화해야 한다는 뜻이다.
+에러가 난 경우, make menuconfig를 실행하여 블루투스 기능을 활성화해야 한다는 뜻이다.
+
+`#if !defined(CONFIG_BT_SPP_ENABLED)`
+
+`#error Serial Bluetooth not available or not enabled. It is only available for the ESP32 chip.`
+
+`#endif`
+
+**→** **CONFIG_BT_SPP_ENABLED**가 정의되어 있지 않은 경우를 체크하고 정의되어있지 않다면 "Serial Bluetooth not available or not enabled. It is only available for the ESP32 chip."이라는 에러메세지를  출력한다.
+("CONFIG_BT_SPP_ENABLED"는 ESP32에서 시리얼 블루투스 프로파일(SPP)를 사용하기 위해 활성화해야 한다.)
+
+이 경우. 사용자가 ESP32칩에서만 시리얼 블루투스 기능을 사용할 수 있다는 의미이다. 
+
+**SPP(Serial Prot Profile)**: 블루투스 프로파일 중 하나로, 블루투스를 통해 시리얼 통신을 할 수 있도록 하는 프로파일
+
+## 스마트폰과 ESP32를 연결하는 방법
+![image](https://user-images.githubusercontent.com/103937366/232017176-11ca1ddc-f3a7-4b24-aaf8-3e4963162155.png)
+
+위의 앱을 설치하여 블루투스로 연결하면 된다.
+ 
 
 ## 실행결과
 
 https://user-images.githubusercontent.com/103937366/232002520-34254752-c207-440e-a320-5ff8a7606d74.mp4
 
-## 
+
 
 
