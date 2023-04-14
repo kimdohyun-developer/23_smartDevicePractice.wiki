@@ -7,4 +7,4 @@ Welcome to the 23_smartDevicePractice wiki!
 
 * [5주차 실습-DHT11 & LCD](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/5%EC%A3%BC%EC%B0%A8-DHT11%EC%99%80-LCD%EC%9D%B4%EC%9A%A9-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95%EA%B3%BC-LCD%EC%B6%9C%EB%A0%A5)
 
-[7주차 보충실습-BlueTooth_LED 제어](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/7%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EC%B6%A9%EC%8B%A4%EC%8A%B5-BlueTooth_%EC%99%B8%EB%B6%80-LED)
+* [7주차 보충실습-BlueTooth_LED 제어](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/7%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EC%B6%A9%EC%8B%A4%EC%8A%B5-BlueTooth_%EC%99%B8%EB%B6%80-LED)
