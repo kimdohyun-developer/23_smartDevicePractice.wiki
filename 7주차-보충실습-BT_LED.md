@@ -1,0 +1,116 @@
+# BlueTooth
+## BlueTooth란?
+블루투스는 근거리 무선 통신의 일종이다.
+
+2021년 7월 13일에 발표된 5.3버전이 최신버전이다.
+
+통신은 주로 slave, master로 구분되며 master-slave, slave-slave로의 통신도 가능하다.
+
+* **master**: 다른 장치나 프로세스를 제어하는 장치나 프로세스
+* **slave**: 다른 장치(master)에 의해 제어되는 장치나 프로세스(즉, slave라고 BlueTooth로 값을 보낼 수 없는 것은 아님)
+![image](https://user-images.githubusercontent.com/103937366/231993295-60dfd943-7322-45a5-83cf-5732204fe4fc.png)
+
+이러한 특징을 이용해 BlueTooth Mesh NetWork를 구성한다면 근거리 무선통신이지만 장거리까지도 통신이 가능하다. 
+![image](https://user-images.githubusercontent.com/103937366/231993776-5fe320c2-0e21-4ba3-9d60-512ee243de02.png)
+
+## BlueTooth의 장점
+1. **무선 통신 기술**:  블루투스는 무선으로 연결되어 있기 때문에, 케이블이나 전선 등의 복잡한 연결 작업 없이도 기기들 간에 데이터를 손쉽게 전송할 수 있습니다.
+
+2. **범용성**:  블루투스는 많은 종류의 기기들(스마트폰, 노트북, 태블릿, 스피커, 이어폰, 마우스, 키보드 etc...) 간에 사용될 수 있다. 
+
+3. **저전력**:  블루투스는 저전력으로 동작하기 때문에, 배터리 수명이 길고 전력 소모가 적다.
+
+4. **안정성**:  블루투스는 안정적으로 동작하며, 데이터 전송 중에 발생할 수 있는 오류를 감지하여 자동으로 복구할 수 있다
+
+5. **적은 비용**:  블루투스는 비교적 저렴한 가격에 사용할 수 있다.(실제로 Bluetooth모듈은 4000원대로 저렴하게 구입이 가능하고 wifi와 비교했을 때 통신비를 지불하지 않아도 됨)
+
+# BlueTooth로 외부 LED제어 실습
+## 회로도
+![image](https://user-images.githubusercontent.com/103937366/232003226-484ec84f-6940-4a51-83f3-25b98814f94e.png)
+
+## 코드
+`#include "BluetoothSerial.h"`
+
+`const char *pin = "1234"; `
+
+`String device_name = "ESP32-BT-Slave";`
+
+`#if !defined(CONFIG_BT_ENABLED) || !defined(CONFIG_BLUEDROID_ENABLED)`
+
+`#error Bluetooth is not enabled! Please run `make menuconfig` to and enable it`
+
+`#endif`
+
+`#if !defined(CONFIG_BT_SPP_ENABLED)`
+
+`#error Serial Bluetooth not available or not enabled. It is only available for the ESP32 chip.`
+
+`#endif`
+
+`BluetoothSerial SerialBT;`
+
+`int LED = 23; //LED를 제어할 PIN`
+
+
+
+`void setup() {`
+
+  `  Serial.begin(115200);`
+
+  `  SerialBT.begin(device_name); //Bluetooth device name`
+
+  `  Serial.printf("The device with name \"%s\" is started.\nNow you can pair it with Bluetooth!\n", device_name.c_str());`
+ 
+  `  #ifdef USE_PIN`
+
+  `  SerialBT.setPin(pin);`
+
+  `  Serial.println("Using PIN");`
+
+  `  #endif`
+
+  `  pinMode(LED,OUTPUT);`
+
+`}`
+
+`void loop() {`
+
+  `    if(Serial.available()){`
+
+  `      SerialBT.write(Serial.read());`
+
+  `    }`
+  
+  `    if (SerialBT.available()) {`
+    
+  `      char txt = SerialBT.read();`
+
+  `    if(txt == 'o'){`
+
+  `      digitalWirte(LED,HIGH);`
+
+  `      //o를 입력하면 LED를 킴`
+       
+  `    } `
+
+  `    else if(txt=='x'){`
+
+  `      digitalWirte(LED,LOW);`
+
+  `      //x를 입력하면  LED를 끔`
+  
+  `    }`
+
+  `  }`
+
+  `  delay(20);`
+ 
+  `}`
+
+## 실행결과
+
+https://user-images.githubusercontent.com/103937366/232002520-34254752-c207-440e-a320-5ff8a7606d74.mp4
+
+## 
+
+
