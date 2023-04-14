@@ -4,7 +4,7 @@
 
 2021년 7월 13일에 발표된 5.3버전이 최신버전이다.
 
-통신은 주로 slave, master로 구분되며 master-slave, slave-slave로의 통신도 가능하다.
+통신은 주로 slave, master로 구분되며 master-slave, master-master, slave-slave의 통신도 가능하다.
 
 * **master**: 다른 장치나 프로세스를 제어하는 장치나 프로세스
 * **slave**: 다른 장치(master)에 의해 제어되는 장치나 프로세스(즉, slave라고 BlueTooth로 값을 보낼 수 없는 것은 아님)
