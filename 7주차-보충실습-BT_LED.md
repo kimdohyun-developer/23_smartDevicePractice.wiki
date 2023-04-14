@@ -8,6 +8,7 @@
 
 * **master**: 다른 장치나 프로세스를 제어하는 장치나 프로세스
 * **slave**: 다른 장치(master)에 의해 제어되는 장치나 프로세스(즉, slave라고 BlueTooth로 값을 보낼 수 없는 것은 아님)
+
 ![image](https://user-images.githubusercontent.com/103937366/231993295-60dfd943-7322-45a5-83cf-5732204fe4fc.png)
 
 이러한 특징을 이용해 BlueTooth Mesh NetWork를 구성한다면 근거리 무선통신이지만 장거리까지도 통신이 가능하다. 
