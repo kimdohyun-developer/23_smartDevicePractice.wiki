@@ -52,8 +52,6 @@
 
 `int LED = 23; //LED를 제어할 PIN`
 
-
-
 `void setup() {`
 
   `  Serial.begin(115200);`
@@ -107,6 +105,17 @@
   `  delay(20);`
  
   `}`
+## 코드 설명
+`#if !defined(CONFIG_BT_ENABLED) || !defined(CONFIG_BLUEDROID_ENABLED)`
+
+`#error Bluetooth is not enabled! Please run  "make menuconfig" to and enable it`
+
+`#endif`
+
+→"CONFIG_BT_ENABLED"와 "CONFIG_BLUEDROID_ENABLED"가 정의되어 있는지 체크하고 정의되어있지 않다면 
+" Bluetooth is not enabled! Please run " make menuconfig " to and enable it"이라는 에러메세지를 출력한다.
+
+이 경우, make menuconfig를 실행하여 블루투스 기능을 활성화해야 한다는 뜻이다.
 
 ## 실행결과
 
