@@ -29,6 +29,8 @@
 ## 회로도
 ![image](https://user-images.githubusercontent.com/103937366/232003226-484ec84f-6940-4a51-83f3-25b98814f94e.png)
 
+2주차와 동일하다.
+
 ## 코드
 `#include "BluetoothSerial.h"`
 
