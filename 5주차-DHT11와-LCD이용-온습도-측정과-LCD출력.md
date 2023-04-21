@@ -1,3 +1,30 @@
+#목차
+* DHT11-온습도센서
+  * DHT11 스펙
+  * DHT11의 원리
+* Liquid Crystal Display with I2C module
+  *  Liquid Crystal Display with I2C module 스펙
+  * LCD의 원리
+  *  I2C 통신이란?
+* LCD 주소 찾기
+  * 코드
+  * 실행결과
+* 실습-DHT11
+  * 코드
+  * 실습 결과
+  * DHT11 오류 해결 과정
+  * serial plotter로 그래프 그리기
+* 실습-LCD
+  * 코드
+  * 실습 결과
+  * LCD 오류 해결 과정
+* 실습-Both
+  * 코드
+  * 실습 결과
+* 후기
+
+
+
 
 # DHT11-온습도센서
 ## DHT11 스펙
@@ -210,7 +237,7 @@ void loop(){
 
 `}`
 
-## 실행
+## 실습 결과
 
 
 https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f-b1f1-cf204da319a1.mp4
@@ -297,7 +324,7 @@ https://user-images.githubusercontent.com/103937366/229092617-c38eb4b9-9e03-4c4f
 
 `}`
 
-## 실행
+## 실습 결과
 https://user-images.githubusercontent.com/103937366/229108781-779f90be-3a10-4cd7-a4aa-2bbe26392db2.mp4
 
 ## LCD연결 오류 해결 과정
@@ -418,13 +445,14 @@ I2C통신을 위한 핀은 GPIO22,21번에 연결해주어야 한다.
   
 `}`
 
-## 실행
+## 실습 결과
 
 
 https://user-images.githubusercontent.com/103937366/229112999-30f3464b-f7c9-4635-8966-1b7187c45022.mp4
 
 
-
+# 후기
+온습도 센서의 원리와 LCD에 대해 알아보면서 각 부품의 원리에 대해 이해하게 되었고 특히, LCD의 I2C통신을 이해하게 되면서 통신에서의 Master와 Slave에 대한 개념이 잡히게 되었다. 또한 2개의 부품을 동시에 연결함으로써 효율적인 회로연결에 대해 생각해 보는 시간을 가졌다.
 
 
 
