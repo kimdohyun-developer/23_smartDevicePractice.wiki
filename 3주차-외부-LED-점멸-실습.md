@@ -71,5 +71,5 @@ https://user-images.githubusercontent.com/103937366/225843686-019e8bb4-4219-4832
 
 https://user-images.githubusercontent.com/103937366/225844618-62ac723f-74fe-4f86-94f7-afdd4f26e7bd.mp4
 
-#후기
+# 후기
 PIN을 통해 LED를 제어함으로써 임베디드 보드가 어떻게 장치를 제어하는 가에 대한 전체적인 틀을 배울 수 있었다. 또한 LED에 맞는 전류가 있다는 것을 배우게 되면서 부품에 적정량의 전류를 전달해야 손상없이 부품을 사용할 수 있다는 것을 깨달았다.
