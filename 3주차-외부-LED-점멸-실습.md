@@ -22,7 +22,7 @@
 
 이 핀맵을 보며 브레드 보드 위에 배선을 해야 쉽다. 그리고 GND는 -극이라는 점을 기억해두자.
 
-# 회로구성
+# 외부 LED 점멸 실습
 ## 회로도
 ![image](https://user-images.githubusercontent.com/103937366/231509704-f251dbfa-856a-4e37-89f5-340cafe427b0.png)
 
