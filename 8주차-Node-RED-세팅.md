@@ -104,7 +104,7 @@ adminAuth: {
 
 이렇게 웹에디터에 접속할 수 있다.
 
-## Node-RED로 HelloWorld! 출력하기
+# Node-RED로 HelloWorld! 출력하기
 
 ![image](https://user-images.githubusercontent.com/103937366/233539815-06229d67-bd0e-40f9-a5ba-9aa1ff6283c0.png)
 
