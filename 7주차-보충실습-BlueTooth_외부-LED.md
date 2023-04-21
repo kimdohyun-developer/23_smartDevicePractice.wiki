@@ -1,3 +1,15 @@
+# 목차
+* BlueTooth
+  * BlueTooth란?
+  *  BlueTooth의 장점
+* BlueTooth로 외부 LED제어 실습
+  * 회로도
+  * 코드
+  * 코드 설명
+  * 스마트폰과 ESP32를 연결하는 방법
+* 실습 결과
+* 후기
+
 # BlueTooth
 ## BlueTooth란?
 블루투스는 근거리 무선 통신의 일종이다.
@@ -147,10 +159,11 @@
 5. connected가 뜨면 성공
  
 
-## 실행결과
+## 실습 결과
 
 https://user-images.githubusercontent.com/103937366/232002520-34254752-c207-440e-a320-5ff8a7606d74.mp4
 
-
-
+# 후기
+평소에 공모전 준비 때문에 BlueTooth통신에 대해 공부하고 있었는데 BlueTooth실습을 통해 더 많은 아이디어를 생각해 낼 수 있었다. 또한 전자출결의 원리도 블루투스를 이용한 것이라는 것을 알게 되면서 BlueTooth의 활용이 
+더 와닿게 되었다.
 
