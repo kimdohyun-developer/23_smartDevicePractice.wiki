@@ -29,7 +29,7 @@
 
 ![image](https://user-images.githubusercontent.com/103937366/233536619-acf5b929-9512-4930-b52c-4c6311f21410.png)
 
-** 2. 관리자 모드로 cmd 시작**
+**2. 관리자 모드로 cmd 시작**
 
 ![image](https://user-images.githubusercontent.com/103937366/233536879-69d11754-6fdf-495a-aed4-e8212d677385.png)
 
