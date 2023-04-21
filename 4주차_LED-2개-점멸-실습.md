@@ -1,6 +1,8 @@
 # 목차
 * 부트로드(BootLoad)-GPIO0
 * ESP32의 부트로더(BootLoader)와 부팅 시퀀스(Booting Sequence)
+  * ESP32의 부트로더(BootLoader)
+  * ESP32의 부팅 시퀀스(Booting Sequence)
 * LED 2개 점멸 실습
 * 실습결과
 * 번외-같은 방법의 연결일 때 다이오드의 종류에 따라 밝기 차이가 다른 이유는?
@@ -43,9 +45,6 @@ ESP32의 부트로더(BootLoader)는 2개가 있다고 한다.
 
 3주차 실습처럼 발광 다이오드에 저항을 연결하여 부품의 손상을 예방함. 
 GND는 하나만 쓰고 제어를 할 GPIO23,22에 연결함.
-
-##  **실제 사진**
-![image](https://user-images.githubusercontent.com/103937366/227478088-a7dab864-f0f5-438b-8de1-d9d724815b25.png)
 
 
 # **코드**
