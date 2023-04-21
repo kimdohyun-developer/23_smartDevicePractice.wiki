@@ -1,10 +1,19 @@
+# 목차
+* Node-RED 
+  * Node-RED란?
+  * Node-RED의 장점
+  * Node-RED설치
+* Node-RED로 HelloWorld! 출력하기
+* Node-RED의 대시보드 사용
+* 후기
+
 # Node-RED
 ## Node-RED란?
 * 흐름 기반 프로그래밍 도구
 * 웹브라우저 기반 플로우 편집기
 * IBM에서 개발하여 2013년에 오픈소스화
 ## Node-RED의 장점
-* 가볍다
+* 가볍다 -> 로우 코드(Low Code)
 * 이해하기 쉬운 흐름기반 프로그래밍 도구
 * 이벤트 기반 및 non-block 모델을 지원한다
 * javaScript로 프로그램 가능
@@ -12,6 +21,7 @@
 * 자신만의 UI를 제작할 수 있다(커스터 마이징 가능)
 * 잘 정리된 개발 가이드 제공
 * 필요한 노드를 직접 제작가능
+* 이벤트 드리븐 작동방식 -> 동시 다발적인 이벤트가 발생해도 처리하는 데 어렵지 않음.
 ## Node-RED설치
 **1. NodeJs 설치**
 
@@ -113,7 +123,25 @@ string 타입으로 바꿔주고 HelloWorld!를 입력한다.
 
 ![image](https://user-images.githubusercontent.com/103937366/233539716-7058554f-584a-46c9-9656-592541f27033.png)
 
+# Node-RED의 대시보드 사용
+일단 대시보드 사용을 위한 노드를 다운로드 받아야한다.
 
+메뉴를 누르고 팔렛트 관리를 누른다. 아래 사진 참고
+
+![image](https://user-images.githubusercontent.com/103937366/233541840-f8dfc430-4d2a-4a21-b4fd-ea9cad49ae1e.png)
+
+그럼 여기서 dashboard를 검색하고 그 중 하나를 다운로드 받는다.
+
+![image](https://user-images.githubusercontent.com/103937366/233541780-e3d2d6b4-7289-4fdc-ae41-c10d493df15d.png)
+
+그럼 이제 대시보드 UI를 사용할 수 있다.
+
+![image](https://user-images.githubusercontent.com/103937366/233542196-2fd4cfe9-0d21-457b-bfc0-367b7046e30f.png)
+
+
+# 후기
+Node-RED를 통해 쉽게 디바이스를 조작할 수 있다는 것을 배웠다. 이후에 센서로 측정한 값을 읽어와서 Node-RED를 사용해 대시보드를 만들어도 괜찮겠다는 생각이 들었다.
+또한 나중에 프로젝트에서 프로토타입을 만들어야 할 때 Node-RED를 이용하여 개발을 한다면 더 나은 서비스를 제공하도록 만들 수 있을 것 같다. 
 
 
  
