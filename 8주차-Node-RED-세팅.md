@@ -35,19 +35,19 @@
 
 **3. Node-RED 설치**
 
-명령어: npm install -g --unsafe-perm node-red
+명령어: `npm install -g --unsafe-perm node-red`
 
 **4. windows용 파이썬, 비주얼스튜디오관련 의존성 처리**
 
-명령어: npm install --global --production windows-build-tools
+명령어: `npm install --global --production windows-build-tools`
 
 **5. 웹에디터의 관리자 비밀번호 설정**
 
-명령어: npm install -g node-red-admin
+명령어: `npm install -g node-red-admin`
 
 **6. 실행 확인후 종료**
 
- 명령어: node-red
+ 명령어: `node-red`
 
 ![image](https://user-images.githubusercontent.com/103937366/233537309-186f695b-f061-436d-86d6-a7550376cd21.png)
 
@@ -55,7 +55,7 @@
 
 **7. 비밀번호등록-해시값복사**
 
-명령어: node-red-admin hash-pw
+명령어:` node-red-admin hash-pw`
 
 ![image](https://user-images.githubusercontent.com/103937366/233537463-064f73b7-7aef-40f3-83bf-6a22ed65060e.png)
 
@@ -67,6 +67,7 @@
 ![image](https://user-images.githubusercontent.com/103937366/233537921-c2c6aaff-15e6-4dc7-894d-472695685c71.png)
 
 js파일을 열어서 아래와 같은 코드를 찾는다.
+
 
 adminAuth: {
 
@@ -88,7 +89,7 @@ adminAuth: {
 
 **9. Node-RED 재실행**
 
-명령어: node-red
+명령어: `node-red`
 
 ![image](https://user-images.githubusercontent.com/103937366/233538526-de956ba9-5fb7-4c4b-8a5a-3bc9ef376396.png)
 
