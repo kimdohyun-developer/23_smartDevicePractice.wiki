@@ -5,7 +5,9 @@
 * MathWorks에서 MATLAB을 기반으로 구축
 
 ## HTTP protocol 
-![image](https://user-images.githubusercontent.com/103937366/235118057-fa602530-c66f-4638-bacd-95c306acc0ab.png)
+
+![image](https://user-images.githubusercontent.com/103937366/235135239-df4e0e7c-6c40-4f5f-b80c-57cbdf976d04.png)
+
 
 * 하이퍼텍스트(HTML) 문서를 교환하기 위해 만들어진 **protocol(통신 규약)**
 * **request(요청)/response(응답)** 구조로 되어있음
