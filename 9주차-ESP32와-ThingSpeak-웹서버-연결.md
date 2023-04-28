@@ -81,6 +81,10 @@ New Channel을 눌러 새로운 채널을 생성한다.
 여기서 Channel ID와 API키를 복사해두자.
 ![image](https://user-images.githubusercontent.com/103937366/235126483-12a7f92c-0e23-4a27-afc4-54dba120e40b.png)
 
+## 라이브러리 추가
+라이브러리를 이용하여 코드를 사용한다면 아래와 같은 라이브러리를 설치해준다.
+![image](https://user-images.githubusercontent.com/103937366/235128590-3fb8014c-4039-442d-a61c-c7bb503b3d47.png)
+
 
 ## 코드
 
@@ -170,4 +174,14 @@ void loop() {
   delay(20000); //통신속도가 너무 빠르면 서버가 값을 읽는데 문제가 생김.
 
 }
+
+## 결과
+
+https://user-images.githubusercontent.com/103937366/235128163-223b6691-aabd-4096-ad1d-de711dd97edb.mp4
+
+서버와 20초마다 통신하며 그래프를 그린다.
+
+###번외- delay()을 쓰는 것이 옳을 까?
+
+
 
