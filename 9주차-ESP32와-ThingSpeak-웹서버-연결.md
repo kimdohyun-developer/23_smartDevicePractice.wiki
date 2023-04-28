@@ -217,4 +217,5 @@ time+1000<millis()는 이전의 millis()값과 현재의 millis()값을 비교�
 
 하지만 조심해야 할 점도 있다. millis();를 저장한 time변수는 long(정수형)이기 때문에 2147483647(int의 MAX)를 넘어가면 오버플로우가 발생해서 오류가 난다. 그러므로 이를 방지하는 코드도 같이 작성해 주어야 한다.
 
-
+# 후기
+Node-RED처럼 서버와 통신하여 ESP32를 사용할 수 있다는 점은 같지만 Node-RED는 내 컴퓨터가 상시로 가동되어야 된다는 점이 조금 아쉬웠는데 ThingSpeak가 이것을 해결해  주었다. 데이터 시각화가 굉장히 잘 되어있어서 소규모 스마트팜이나 스마트공장에서 MES(Manufacturing Execution System)와 HMI(Human Machine Interface) 구축할 때 쓰면 좋을 것 같다. 
