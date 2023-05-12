@@ -149,6 +149,7 @@ ESP32의 데이터 시트를 보면 아래와 같이 나와있다.
 우리가 센서에서 값을 읽어 들여올 때 사용하는 A0,A1..등의 핀은 사실 디지털 핀과는 다르게 **PWM(Pulse Width Modulation)** 방식을 사용한다.
 
 **PWM(Pulse Width Modulation)** 이란 펄스 변조의 일종으로 신호의 크기에 따라 펄스의 폭을 변조하는 방식이다.(아래의 사진으로 더 쉽게 이해하자.)
+
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/60554d25-92d6-402a-90a3-4f4046ef279f)
 
 > 센서는 저항 변화로 값을 측정하지만 **저항의 변화는 곧 전압의 변화(옴의 법칙)** 이기 때문에  PWM을 적용시켜서 값을 측정할 수 있다.
