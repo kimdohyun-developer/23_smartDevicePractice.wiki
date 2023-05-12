@@ -1,3 +1,11 @@
+# 목차
+* NodeRED로 이해하는 HTTP프로토콜
+* 실습
+  * 플로우 구성
+  * 각 노드 설정
+* 결과
+* 후기
+
 # NodeRED로 이해하는 HTTP프로토콜
 일단 Node-RED는 Node.js위에서 작동되므로 Node.js에서 웹에 get을 요청하는 방법을 알아봤으면 한다.
 
