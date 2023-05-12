@@ -59,7 +59,7 @@ PWM을 이용해 0,1로 데이터를 전송할 수 있는 것이다. 실제 제�
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/1c7baa77-27c8-405e-9d49-abca4a3c61c8)
 
-위의 부분은 칩, 특징, 크리스탈(발진기: 원하는 주파수로 주기적 파형을 생성하는 전자 회로), MAC주소(물리주소)를 나타낸다.
+위의 부분은 칩, 특징, 크리스탈 오실레이터(발진기: 원하는 주파수로 주기적 파형을 생성하는 전자 회로), MAC주소(물리주소)를 나타낸다.
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/82059e97-4168-48fa-ab86-ab3f66b7fcaf)
 
