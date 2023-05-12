@@ -59,7 +59,7 @@ Dedug 노드는 아래와 같이 대상을 msg로 설정해주고 디버그 창�
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/84b44e4b-3e7b-4679-b287-cacc781204e5)
 
 # 결과
+https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/964e5a23-25f6-4a3e-aa9b-bbf68e8daab2
 
-
-# 추가로 알게된것
 # 후기
+방학때 공부했던 웹프로그래밍이 웹의 작동원리를 이해하는 데 도움을 주어서 쉽게 이해할 수 있었다. 또한 최근에는 임베디드 시스템을 공부하고 있는데 어떤 제품을 만드느냐에 따라 다르겠지만 웹과의 연동을 필요로 하는 제품을 만들 수 도 있기 때문에 웹에 대한 지식도 필요하다는 것을 느꼈다. 
