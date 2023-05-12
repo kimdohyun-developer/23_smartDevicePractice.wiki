@@ -1,5 +1,118 @@
 # 실습
 ## 코드
+#include <WiFi.h>
+
+#include <HTTPClient.h>
+
+#include <DHT.h>
+
+#define DHTPIN 13          // DHT 센서 데이터 핀
+
+#define DHTTYPE DHT11     // DHT11 센서 사용
+
+
+const char* ssid = "SSID"; // WiFi 네트워크 이름
+
+const char* password = "PASS"; // WiFi 네트워크 비밀번호
+
+const char* server = "api.thingspeak.com"; // Thingspeak API 서버
+
+const String apiKey = "APIKEY"; // Thingspeak API 키
+
+
+WiFiClient client;
+
+DHT dht(DHTPIN, DHTTYPE);
+
+
+void setup() {
+
+  Serial.begin(115200);
+
+  dht.begin();
+
+  WiFi.begin(ssid, password);
+
+  Serial.print("Connecting to WiFi...");
+
+  while (WiFi.status() != WL_CONNECTED) {
+
+    delay(1000);
+
+    Serial.print(".");
+
+  }
+
+  Serial.println("Connected to WiFi");
+
+}
+
+void loop() {
+
+  float temperature = dht.readTemperature(); // 온도 측정
+
+  float humidity = dht.readHumidity(); // 습도 측정
+
+  if (isnan(temperature) || isnan(humidity)) { // 센서 값이 유효하지 않은 경우
+
+    Serial.println("Failed to read from DHT sensor!");
+
+    delay(1000);
+
+    return;
+
+  }
+
+  String url = "/update?api_key=" + apiKey;
+
+  url += "&field1=" + String(temperature, 2);
+
+  url += "&field2=" + String(humidity, 2);
+
+  Serial.print("Sending data to Thingspeak: ");
+
+  Serial.println(url);
+
+  if (client.connect(server, 80)) { // Thingspeak 서버에 연결
+
+    client.print(String("GET ") + url + " HTTP/1.1\r\n" +
+
+                 "Host: " + server + "\r\n" +
+
+                 "Connection: close\r\n\r\n");
+
+    delay(1000);
+
+  }
+
+  else {
+
+    Serial.println("Failed to connect to Thingspeak!");
+
+    delay(1000);
+
+    return;
+
+  }
+
+  while (client.available()) {
+
+    String line = client.readStringUntil('\r');
+
+    Serial.print(line);
+
+  }
+
+  Serial.println();
+
+  client.stop(); // 연결 종료
+
+  delay(20000); // 20초 대기
+
+}
+
+
+
 ## 결과
 
 # 추가로 알게 된 것들
