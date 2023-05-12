@@ -13,7 +13,7 @@
 
 정리하자면 Node-RED는 아래의 이미지 처럼 작동하는 것이다.
 
-![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/6a95886a-8a12-4f1b-92af-60530dda488e)
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/dfc89495-db0b-4dc7-a546-a9342d41069e)
 
 
 
@@ -30,7 +30,7 @@
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/d5b53f4b-2dbb-4ba3-95c5-9c71c694e355)
 
-위의 노드는 아래처럼 설정해준다.
+HTTP IN 노드는 아래처럼 설정해준다.
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/4b24014f-23e7-4b0b-b4c9-a4d7af09fe4a)
 
@@ -38,7 +38,7 @@
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/effeb78b-61ea-4d17-b209-cbedc0f64679)
 
-위의 노드는 아래의 코드를 넣어준다.
+Function 노드는 아래의 코드를 넣어준다.
 
 `msg.payload = msg.payload.temperature;`
 
@@ -48,13 +48,13 @@
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/ada4cc19-2b6f-4069-b513-a11bd2eecd5c)
 
-이 노드는 HTTP에서 request가 성공했음을 알려주는 상태코드이다. 간단하게 상태에 200을 입력해준다.
+HTTP Response 노드는 HTTP에서 request가 성공했음을 알려주는 상태코드이다. 간단하게 상태에 200을 입력해준다.
 
 ***
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/ae74818d-8c69-4617-b3e3-dd61ad18e88e)
 
-Dedug노드는 아래와 같이 대상을 msg로 설정해주고 디버그 창을 체크해준다.
+Dedug 노드는 아래와 같이 대상을 msg로 설정해주고 디버그 창을 체크해준다.
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/84b44e4b-3e7b-4679-b287-cacc781204e5)
 
