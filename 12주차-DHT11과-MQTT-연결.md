@@ -5,7 +5,6 @@
   * HIVEMQ설정
   * 코드
   * 실습 결과
-* 번외
 * 후기
 
 # TCP/UDP
@@ -165,8 +164,6 @@ void loop() {
 https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/de5d1a07-278f-4de8-a367-d832214a77e9
 
 메세지가 잘 송신되는 것을 볼 수 있음.
-
-# 번외
 
 # 후기
 메세지 송수신으로도 제어를 할 수 있기 때문에 개발언어에 제약을 받지 않는 것이 장점이라고 생각한다. 또한 Node-RED와도 굉장히 잘 맞을 거라고 생각한다.
