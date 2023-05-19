@@ -2,6 +2,7 @@
 * TCP/UDP
 * MQTT
 * 실습
+  * HIVEMQ설정
   * 코드
   * 실습 결과
 * 번외
@@ -47,10 +48,29 @@
 * 다양한 개발언어(C/C++/Java/Node.js/Python/Arduino)의 **다양한 클라이언트 지원**
 
 # 실습
+
 ## 라이브러리 설치
 ![스크린샷 2023-05-19 174807](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/c56f9c22-36b3-45a2-a24f-0ed3229a2640)
 
 [라이브러리 공식문서 보러가기](https://github.com/plapointe6/EspMQTTClient)
+
+
+## HIVEMQ설정
+
+[HIVEMQ 클라이언트 바로가기](https://www.hivemq.com/demos/websocket-client/)
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/cca45ab5-68ae-476d-87ae-b73587ec6e18)
+
+1. Connect 누르기(만약 username과 password를 설정하고 싶으면 해도 됨. 보안상 그게 더 좋다.)
+
+2. topic이름 설정 → Qos를 2로 설정 → retain설정
+
+3. publish
+
+4. subscription에서 add new topic subsciption 클릭 → 위의 코드에서 설정한 sm/temp,sm/humid로 생성
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/adea142f-4572-45a9-9316-337a9d85fd99)
+
+
 
 ## 코드
 
