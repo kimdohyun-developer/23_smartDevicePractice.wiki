@@ -39,10 +39,18 @@
 
 # MQTT
 ## MQTT(Message Queueing Telemetry Transport)란?
-![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/733dc183-f5c6-43de-b0b3-1c9c0a758c9b)
-
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/485c81c3-1419-463d-a4a5-7622da0bab18)
 * 2016년 국제 표준화 된 (ISO 표준 ISO/IEC PRF 20922) **발행-구독(Publish-Subscribe) 기반의 메시지 송수신 프로토콜**
 * TCP/IP 프로토콜 위에서 동작하지만 동시에 굉장히 가벼우며, 많은 통신 제약들을 해결
+
+## MQTT의 전체적인 형태
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/54e66b96-ceac-4b3d-ac22-9b8aff033273)
+
+**모든 디바이스는 publish와 subscribe를 통해 데이터를 주고 받으며 모든 데이터는 브로커(broker)를 거침.**
+
+
+
 
 ## MQTT의 특징
 * TCP를 사용하기 때문에 **연결지향적**임.
