@@ -41,7 +41,7 @@
 ## MQTT(Message Queueing Telemetry Transport)란?
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/733dc183-f5c6-43de-b0b3-1c9c0a758c9b)
 
-* 2016년 국제 표준화 된 (ISO 표준 ISO/IEC PRF 20922) 발행-구독(Publish-Subscribe) 기반의 메시지 송수신 프로토콜
+* 2016년 국제 표준화 된 (ISO 표준 ISO/IEC PRF 20922) **발행-구독(Publish-Subscribe) 기반의 메시지 송수신 프로토콜**
 * TCP/IP 프로토콜 위에서 동작하지만 동시에 굉장히 가벼우며, 많은 통신 제약들을 해결
 
 ## MQTT의 특징
