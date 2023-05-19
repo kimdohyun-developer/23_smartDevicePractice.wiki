@@ -5,6 +5,7 @@
   * HIVEMQ설정
   * 코드
   * 실습 결과
+     * 스마트폰에서 MQTT확인
 * 후기
 
 # TCP/UDP
@@ -164,6 +165,20 @@ void loop() {
 https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/de5d1a07-278f-4de8-a367-d832214a77e9
 
 메세지가 잘 송신되는 것을 볼 수 있음.
+
+### 스마트폰에서 MQTT 메세지 확인
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/1565b3fe-917f-4856-bd7c-00feb6cfcbca)
+
+위의 앱을 설치한다. 
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/9fd9841f-b476-416f-974c-62961059dbe3)
+
+
+그리고 subscribe에 가서 topic을 추가해주면 아래와 같이 메세지를 스마트폰에서도 볼 수 있다.
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/50ad1f7f-fb45-4355-98e0-30466253d767)
+
+결과가 잘 나오는 것을 볼 수 있다.
 
 # 후기
 메세지 송수신으로도 제어를 할 수 있기 때문에 개발언어에 제약을 받지 않는 것이 장점이라고 생각한다. 또한 Node-RED와도 굉장히 잘 맞을 거라고 생각한다.
