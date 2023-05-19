@@ -9,6 +9,10 @@
 * 후기
 
 # TCP/UDP
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/d14371f9-09ad-46d2-a384-a53cd09517c1)
+
+**TCP와 UDP는 모두 OSI 7계층에서 4계층인 Transport(전송)계층에서 사용되는 프로토콜이다.**
+
 ## TCP(Transmission Control Protocol)란?
 컴퓨터가 다른 컴퓨터와 데이터 통신을 하기 위한 규약(프로토콜)의 일종으로 직역하면 전송 제어 프로토콜이다. 주로 이메일이나 WWW.서비스처럼 **신뢰성과 순차**가 중요한 곳에 사용됨.
 
