@@ -29,6 +29,8 @@
 https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/49d06b7f-994d-46e6-8e39-7ae2cb515f94
 # 번외
 ## Node-RED->MQTT Broker->ESP32순으로 제어하는 방법(subscribe를 이용)
+실습에서는 ESP32에서 Publish만 했었는데 갑자기 Subscribe는 어떻게 하는 지 궁금해져서 해보게 되었고 그 내용을 적음
+
 ### 노드 구성
 DashBoard에서 Switch를 onOff하면 esp32에 연결된 LED도 꺼지고 켜지도록 하고 Slide바를 움직이면 밝기 조절도 하게 만들어보겠음.
 
