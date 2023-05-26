@@ -42,7 +42,7 @@ DashBoard에서 Switch를 onOff하면 esp32에 연결된 LED도 꺼지고 켜지
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/e39b1133-bc89-4748-aa60-d26bdace231e)
 
-이제 ESP32에서 Subscribe를 해서 MQTT Broker의 메세지를 읽어와서 제어가 되도록 코드를 짜면 완성됨.
+이제 ESP32에서 Subscribe를 해서 MQTT Broker의 메세지를 읽어와서 제어가 되도록 코드를 작성하면 완성됨.
 
 ### 코드
 
