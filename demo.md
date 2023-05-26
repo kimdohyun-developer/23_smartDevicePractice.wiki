@@ -335,3 +335,6 @@
         "hidden": false
     }
 ]
+
+# add
+client.enable을 넣고 안넣고의 차이.
