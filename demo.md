@@ -8,7 +8,6 @@
 
 
 # node-json
-
 [
     {
         "id": "391be1288515e551",
@@ -36,7 +35,9 @@
         "wires": [
             [
                 "777e6d74ea4121b3",
-                "b333965f1dad09bc"
+                "b333965f1dad09bc",
+                "0f344f0e2bcceb30",
+                "768720cb2e4b33d8"
             ]
         ]
     },
@@ -54,7 +55,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 320,
-        "y": 260,
+        "y": 360,
         "wires": []
     },
     {
@@ -71,11 +72,13 @@
         "rh": 0,
         "inputs": 0,
         "x": 120,
-        "y": 400,
+        "y": 520,
         "wires": [
             [
                 "6171886fee68b9f8",
-                "5dd2db74447d777c"
+                "5dd2db74447d777c",
+                "eb5b42cbaed2457e",
+                "b55017a96e063d5d"
             ]
         ]
     },
@@ -92,7 +95,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 320,
-        "y": 400,
+        "y": 620,
         "wires": []
     },
     {
@@ -120,7 +123,7 @@
         "diff": false,
         "className": "",
         "x": 310,
-        "y": 320,
+        "y": 520,
         "wires": []
     },
     {
@@ -128,7 +131,7 @@
         "type": "ui_gauge",
         "z": "391be1288515e551",
         "name": "",
-        "group": "2b7ac01b.fc984",
+        "group": "87f9022bbd5bf88d",
         "order": 0,
         "width": 0,
         "height": 0,
@@ -148,7 +151,129 @@
         "diff": false,
         "className": "",
         "x": 330,
-        "y": 180,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "eb5b42cbaed2457e",
+        "type": "ui_text",
+        "z": "391be1288515e551",
+        "group": "2b7ac01b.fc984",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "humid",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "x": 310,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "b55017a96e063d5d",
+        "type": "ui_chart",
+        "z": "391be1288515e551",
+        "name": "",
+        "group": "2b7ac01b.fc984",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "label": "humid",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 310,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0f344f0e2bcceb30",
+        "type": "ui_chart",
+        "z": "391be1288515e551",
+        "name": "",
+        "group": "87f9022bbd5bf88d",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "label": "temperature",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 330,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "768720cb2e4b33d8",
+        "type": "ui_text",
+        "z": "391be1288515e551",
+        "group": "87f9022bbd5bf88d",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "temperature",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "x": 330,
+        "y": 220,
         "wires": []
     },
     {
@@ -181,9 +306,20 @@
     {
         "id": "2b7ac01b.fc984",
         "type": "ui_group",
-        "name": "SENSORS",
+        "name": "Humid",
         "tab": "99ab8dc5.f435c",
         "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "87f9022bbd5bf88d",
+        "type": "ui_group",
+        "name": "Temperature",
+        "tab": "99ab8dc5.f435c",
+        "order": 2,
         "disp": true,
         "width": "6",
         "collapse": false,
@@ -199,5 +335,3 @@
         "hidden": false
     }
 ]
-
-
