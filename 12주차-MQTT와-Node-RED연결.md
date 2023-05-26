@@ -4,7 +4,7 @@
   * Node-RED 노드 설정
   * 실습결과
 * 번외
-  * subscribe()함수 사용해보기
+  * Node-RED->MQTT Broker->ESP32순으로 제어하는 방법(subscribe를 이용)
   * client.enableDebuggingMessages();을 빼고 실행한다면? 
 * 후기
 
