@@ -52,9 +52,9 @@ int bright = 255;
 
 EspMQTTClient client(
 
-  "Test", // SSID
+  "SSID", // SSID
 
-  "rarp9741", // PW
+  "PW", // PW
 
   "broker.mqtt-dashboard.com", // MQTT Broker 서버 IP
 
