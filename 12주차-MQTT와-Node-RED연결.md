@@ -26,7 +26,9 @@
 
 
 ## 실습 결과
-https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/49d06b7f-994d-46e6-8e39-7ae2cb515f94
+
+https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/8cc16136-eb6d-4bc5-aae6-ae72fc2ca5c7
+
 # 번외
 ## Node-RED->MQTT Broker->ESP32순으로 제어하는 방법(subscribe를 이용)
 실습에서는 ESP32에서 Publish만 했었는데 갑자기 Subscribe는 어떻게 하는 지 궁금해져서 해보게 되었고 그 내용을 적음
