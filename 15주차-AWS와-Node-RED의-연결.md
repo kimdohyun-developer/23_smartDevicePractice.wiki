@@ -18,7 +18,7 @@
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/21702e7d-3e94-450d-9bbc-4c7b2092573d)
 
-위의 사진과 같은 구조로 연결이 된다.
+위의 사진과 같은 구조로 연결이 됨.
 
 이전의 실습에서는 외부에서 제공하는 HIVEMQ라는 MQTT서비스를 사용하여 Node-RED와 연결해보았음.
 
