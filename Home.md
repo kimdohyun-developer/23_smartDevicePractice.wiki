@@ -33,3 +33,5 @@
 * [13주차 ESP32 웹서버](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/13%EC%A3%BC%EC%B0%A8-ESP32-%EC%9B%B9%EC%84%9C%EB%B2%84)
 
 * [14주차 13주차 보충 & AWS 연결](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/14%EC%A3%BC%EC%B0%A8-13%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EC%B6%A9-&-AWS-%EC%97%B0%EA%B2%B0)
+
+* [15주차 AWS와 Node-RED연결](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/15%EC%A3%BC%EC%B0%A8-AWS%EC%99%80-Node-RED%EC%9D%98-%EC%97%B0%EA%B2%B0)
