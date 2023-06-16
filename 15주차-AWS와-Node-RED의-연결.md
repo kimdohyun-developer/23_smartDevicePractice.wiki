@@ -192,7 +192,6 @@ Semtech에서 개발한 저전력 통신변조 기술임.
 각 전자기기마다 노드 번호를 할당해서 통신하기 때문에 유심이 필요없다.
 
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/6c3a9132-47a9-4642-9751-163c7f14ab74)
-
 > Lora통신모듈
 
 # 후기(한학기 수업을 마치며)
