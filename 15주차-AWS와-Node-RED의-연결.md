@@ -3,8 +3,11 @@
 * AWS와 Node-RED연결
    * 코드
    * Node-RED플로우 구성
+*번외-Wifi와 BlueTooth외의 연결 방법
 
 * 후기(한학기 수업을 마치며)
+
+
 
 # AWS IoT Core:MQTT
 
