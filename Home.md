@@ -19,7 +19,7 @@
 
 * [8주차 Node-RED 세팅](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/8%EC%A3%BC%EC%B0%A8-Node-RED-%EC%84%B8%ED%8C%85)
 
-# 9주차~14주차: 기말고사 
+# 9주차~15주차: 기말고사 
 * [9주차 ESP32와 ThingSpeak 웹서버 연결](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/9%EC%A3%BC%EC%B0%A8-ESP32%EC%99%80-ThingSpeak-%EC%9B%B9%EC%84%9C%EB%B2%84-%EC%97%B0%EA%B2%B0)
 
 * [10주차 [1] DHT11 온습도 측정과 ThingSpeak 연결](https://github.com/kimdohyun-developer/23_smartDevicePractice/wiki/10%EC%A3%BC%EC%B0%A8-%5B1%5D-DHT11-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95%EA%B3%BC-ThingSpeak-%EC%97%B0%EA%B2%B0)
