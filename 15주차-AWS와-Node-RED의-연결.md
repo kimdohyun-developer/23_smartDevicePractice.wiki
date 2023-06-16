@@ -3,8 +3,7 @@
 * AWS와 Node-RED연결
    * 코드
    * Node-RED플로우 구성
-*번외-Wifi와 BlueTooth외의 연결 방법
-
+* 번외-Wifi나 BlueTooth외에 IoT에서 사용할 수 있는 통신 방법
 * 후기(한학기 수업을 마치며)
 
 
@@ -162,6 +161,39 @@
 ![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/2c236c3b-515c-4d90-8416-b061ccd8b2e1)
 
 12주차 실습과 같이 MQTT IN 노드와 payload를 연결하고 이외에 dashBoard의 UI를 구성하면 됨.
+
+# 번외-Wifi나 BlueTooth외에 IoT에서 사용할 수 있는 통신 방법
+
+## 시리얼 통신
+* RS-422: 전이중(Full Duplex) 통신방식
+* RS-485: 반이중(Half-duplex)통신방식
+
+> 이외에도 RS-232C, RS-423 도 있음.
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/6bae789f-42aa-4231-a3c6-0cf9e5307c3c)
+
+
+## ZigBee
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/0fb5e42d-67cb-4970-9a85-b0c71f79f446)
+
+ZigBee는 스마트홈에 사용되는 근거리 무선 통신 기술 프로토콜 중 하나로 단거리 양뱡향 통신 이라는 점에서 BlueTooth와 비슷하지만 IoT에 특화되어 반응속도가 훨씬 빠름.
+
+이런 장점때문에 IoT뿐만아니라 드론에도 지그비 통신이 사용됨.
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/935b99f7-1880-493b-ad76-a5144d16053d)
+
+## Lora
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/b2ca6b5e-90b5-4bd1-bdb7-53b4e3faa92b)
+
+Semtech에서 개발한 저전력 통신변조 기술임.
+
+ IoT통신을 위해 만들어진 통신 규격으로 다른 통신규격과 다르게 초장거리 연결과 저전력으로 환경이 좋다면 최대 16km(서울시에서 광명시 정도 되는 거리) 정도의 통신이 가능함.
+
+각 전자기기마다 노드 번호를 할당해서 통신하기 때문에 유심이 필요없다.
+
+![image](https://github.com/kimdohyun-developer/23_smartDevicePractice/assets/103937366/6c3a9132-47a9-4642-9751-163c7f14ab74)
+
+> Lora통신모듈
 
 # 후기(한학기 수업을 마치며)
 15주차 동안  ESP32를 사용하면서 임베디드시스템에 대한 지식을 쌓을 수 있었고 앞으로 컴퓨터 공학과에 재학하면서 임베디드 시스템을 공부해볼 계획이다. 이번 학기 수업에서는 임베디드 개발 보드에 코드를 올리는 것까지만 해보았지만 앞으로 대학교에 다니면서 ESP32나 Arduino가 아닌 STM32를 사용해서 임베디드시스템을 공부해보고 싶은 욕심이 생겼다. 또한 소프트웨어 뿐만 아니라 하드웨어적 측면(PCB, 아트웍, 전자공학 등등)으로도 공부해보고 싶다. 
